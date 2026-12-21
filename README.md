@@ -15,6 +15,18 @@
   <img alt="Version" src="https://img.shields.io/badge/Version-1.0.0-1F6FEB">
 </p>
 
+<p align="center">
+  <a href="README_EN.md">English</a> | <b>简体中文</b>
+</p>
+
+<p align="center">
+  <a href="https://aka.doubaocdn.com/s/XOvZzzUBjb"><b>⬇️ 下载 ENVX-102 v1.0.0 APK（约 3.6 MB）</b></a>
+</p>
+
+> **下载说明**：点击上方按钮可直接下载安装包；如果 GitHub 内打开无法下载，请在新浏览器标签中打开该链接。当前仓库用于软件介绍与安装包下载，源码暂未公开。
+>
+> **语言说明**：当前 App 界面以简体中文为主，多语言界面仍在计划中；本 README 提供英文介绍页。
+
 ---
 
 ## 项目简介
@@ -153,6 +165,7 @@
 ## 版本信息
 
 - 当前版本：`v1.0.0`（Android 构建号 `407`）
+- APK SHA-256：`D7D3CF373E739DF1B45AD320D474873346DD3BD6639B33E1BEC57943C33B7B56`
 - 包名：`com.vmock.envx102`
 - 模块框架：libxposed API 102（LSPosed）
 - 2026-12-21：ENVX-102 v1.0.0 首次发布，包含全新应用图标、免 Root 基础模式、完整 Root + LSPosed 环境模拟、地图选点、位置库、路线模拟、分应用策略、虚拟媒体 EXIF 与安全加固
