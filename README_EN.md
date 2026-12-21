@@ -12,7 +12,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Android%2010%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Framework" src="https://img.shields.io/badge/Root-LSPosed%20API%20102-5B5BF5">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/Version-1.0.0-1F6FEB">
+  <img alt="Version" src="https://img.shields.io/badge/Version-1.1.0-1F6FEB">
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <a href="https://aka.doubaocdn.com/s/XOvZzzUBjb"><b>⬇️ Download ENVX-102 v1.0.0 APK (about 3.6 MB)</b></a>
+  <a href="https://aka.doubaocdn.com/s/FPexiGRfwD"><b>⬇️ Download ENVX-102 v1.1.0 APK (about 3.5 MB)</b></a>
 </p>
 
 > **Download note**: Click the button above to download the APK directly. If it cannot be opened inside GitHub, open the link in a new browser tab. This repository currently hosts the project introduction and APK download; the source code is not public yet.
 >
-> **Language note**: The app UI is currently Simplified Chinese; multi-language UI support is planned. This English README is provided for international users.
+> **Language note**: The app now includes a built-in multilingual UI that follows the system language by default. You can also switch manually in **System → Language** between **Simplified Chinese / English / 日本語 / 한국어 / Español / Русский**. Unsupported system languages fall back to Simplified Chinese.
 
 ---
 
@@ -88,6 +88,13 @@ It uses a **Root + LSPosed (libxposed API 102)** system-level hook and also prov
 - AES-256-GCM encrypted local license tokens via AndroidKeyStore
 - R8 obfuscation, resource shrinking, and APK v3 signing
 
+### Built-in multilingual UI
+- **Follows the system language by default** with no manual setup required
+- Manual switching between **Simplified Chinese, English, 日本語, 한국어, Español, Русский**
+- Takes effect immediately without signing out or losing saved locations, license status, or simulation settings
+- Unsupported system languages fall back to Simplified Chinese; missing translations fall back to English
+- Entry point: **System → Language**
+
 ---
 
 ## Requirements
@@ -106,10 +113,11 @@ It uses a **Root + LSPosed (libxposed API 102)** system-level hook and also prov
 ## Quick Start
 
 1. Install and sign in to ENVX-102.
-2. Pick a location on the map, or choose a saved location / preset city from the environment library.
-3. On the home screen, enable Location (GPS / Fused), WiFi scan, Cell / Carrier, and Bluetooth as needed.
-4. Tap **Start Simulation** and wait until the status pill shows **Simulating**.
-5. Force-stop and reopen the target app after switching environments or changing per-app policies.
+2. Choose language: the app follows the system language by default; change it any time in **System → Language**.
+3. Pick a location on the map, or choose a saved location / preset city from the environment library.
+4. On the home screen, enable Location (GPS / Fused), WiFi scan, Cell / Carrier, and Bluetooth as needed.
+5. Tap **Start Simulation** and wait until the status pill shows **Simulating**.
+6. Force-stop and reopen the target app after switching environments or changing per-app policies.
 
 ---
 
@@ -121,6 +129,9 @@ No for the basic mock-location mode. Full WiFi, cell/carrier, Bluetooth, and dee
 ### Which Android versions are supported?
 Android 10 and later (API 29+). Full features require Root and an LSPosed version compatible with libxposed API 102.
 
+### Which languages are supported? How do I switch?
+The app follows the system language by default. You can also switch manually in **System → Language** between Simplified Chinese, English, 日本語, 한국어, Español, and Русский. Switching languages does not affect login, license status, saved locations, or simulation settings.
+
 ### Why does the target app not see the new location?
 Check that the target app is enabled in LSPosed scope, set to **Spoof** inside ENVX-102, then force-stop and reopen it. Some apps may also require **Cell passthrough** or adjusting the hidden Mock trace option.
 
@@ -131,16 +142,18 @@ Results depend on Android version, ROM, and the target app's detection logic. No
 
 ## Keywords
 
-Android location simulator, Android mock location, fake GPS, GPS spoofer, location spoofer, LSPosed module, Xposed module, libxposed API 102, rooted Android location spoofing, WiFi scan simulator, WiFi spoofer, cell tower simulator, telephony operator simulator, Bluetooth environment simulator, route simulation, per-app location mock, mock location hider, location history, environment library, Android LBS testing tool, ENVX-102
+Android location simulator, Android mock location, fake GPS, GPS spoofer, location spoofer, LSPosed module, Xposed module, libxposed API 102, rooted Android location spoofing, WiFi scan simulator, WiFi spoofer, cell tower simulator, telephony operator simulator, Bluetooth environment simulator, route simulation, per-app location mock, mock location hider, location history, environment library, Android LBS testing tool, multilingual app, follow system language, multi-language UI, Chinese English Japanese Korean Spanish Russian, ENVX-102
 
 ---
 
 ## Version
 
-- Current version: `v1.0.0` (Android build number `407`)
+- Current version: `v1.1.0` (Android build number `408`)
 - Package: `com.vmock.envx102`
 - Module framework: libxposed API 102 (LSPosed)
-- APK SHA-256: `D7D3CF373E739DF1B45AD320D474873346DD3BD6639B33E1BEC57943C33B7B56`
+- APK SHA-256: `9A933F439F85F4F1847E49023A68D1DABBB1F9E1AF6A438B0DDFEB46C38BCE7B`
+- 2026-12-21: ENVX-102 v1.1.0 released with built-in multilingual UI (follows system by default; manual switch for Simplified Chinese, English, 日本語, 한국어, Español, Русский), a new Language settings page, and unchanged login, license, location data, and simulation settings
+- 2026-12-21: ENVX-102 v1.0.0 first public release featuring the new app icon, no-root basic mode, Root + LSPosed environment simulation, map picker, environment library, route simulation, per-app policies, virtual media EXIF, and security hardening
 
 ---
 
