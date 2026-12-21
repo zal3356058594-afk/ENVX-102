@@ -12,7 +12,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Android%2010%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Framework" src="https://img.shields.io/badge/Root-LSPosed%20API%20102-5B5BF5">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/Version-3.4.10--envx102.77-1F6FEB">
+  <img alt="Version" src="https://img.shields.io/badge/Version-1.0.0-1F6FEB">
 </p>
 
 ---
@@ -152,11 +152,10 @@
 
 ## 版本信息
 
-- 当前版本：`3.4.10-envx102.77`（versionCode `407`）
+- 当前版本：`v1.0.0`（Android 构建号 `407`）
 - 包名：`com.vmock.envx102`
 - 模块框架：libxposed API 102（LSPosed）
-- 2026-12-21：新增应用图标；保留原有登录、环境与授权数据
-- 2026-12-21：服务端新增风控告警（非绑定设备令牌、旧会话冲突、心跳异常、多 IP 使用、暴力登录、接口高频错误）
+- 2026-12-21：ENVX-102 v1.0.0 首次发布，包含全新应用图标、免 Root 基础模式、完整 Root + LSPosed 环境模拟、地图选点、位置库、路线模拟、分应用策略、虚拟媒体 EXIF 与安全加固
 
 ---
 
