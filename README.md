@@ -12,7 +12,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Android%2010%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Framework" src="https://img.shields.io/badge/Root-LSPosed%20API%20102-5B5BF5">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/Version-1.0.0-1F6FEB">
+  <img alt="Version" src="https://img.shields.io/badge/Version-1.1.0-1F6FEB">
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <a href="https://aka.doubaocdn.com/s/XOvZzzUBjb"><b>⬇️ 下载 ENVX-102 v1.0.0 APK（约 3.6 MB）</b></a>
+  <a href="https://aka.doubaocdn.com/s/FPexiGRfwD"><b>⬇️ 下载 ENVX-102 v1.1.0 APK（约 3.5 MB）</b></a>
 </p>
 
 > **下载说明**：点击上方按钮可直接下载安装包；如果 GitHub 内打开无法下载，请在新浏览器标签中打开该链接。当前仓库用于软件介绍与安装包下载，源码暂未公开。
 >
-> **语言说明**：当前 App 界面以简体中文为主，多语言界面仍在计划中；本 README 提供英文介绍页。
+> **语言说明**：App 内置多语言界面，默认跟随系统语言，也可在「系统 → 语言」中手动切换 **简体中文 / English / 日本語 / 한국어 / Español / Русский**；系统语言不在列表内时回退简体中文。本 README 提供英文介绍页。
 
 ---
 
@@ -94,6 +94,13 @@
 - 发布版本启用 R8 代码混淆、资源裁剪与 APK v3 签名
 - 仅允许必要域名明文流量限制与最小化网络安全配置
 
+### 9. App 内多语言界面
+- 默认 **跟随系统语言**，无需手动配置即可匹配系统语言
+- 支持热门语言手动切换：**简体中文、English、日本語、한국어、Español、Русский**
+- 切换后立即生效，不退出登录、不丢失已保存位置、授权状态与模拟配置
+- 系统语言不在支持列表时自动回退简体中文，缺少译文时使用英文兜底
+- 入口：**系统 → 语言**
+
 ---
 
 ## 适用场景
@@ -124,11 +131,12 @@
 ## 快速开始
 
 1. **安装并登录**：安装 ENVX-102，登录账号并确认授权状态。
-2. **选择位置**：在「地图选点」选择位置，或在「位置库」直接选择已保存位置 / 预置城市。
-3. **确认模拟项**：回到主页，按需打开「定位（GPS / Fused）」「WiFi 扫描与连接」「基站 / 运营商」「蓝牙」。
-4. **开始模拟**：点击「开始模拟」，确认顶部状态胶囊变为「模拟中」。
-5. **重新打开目标 App**：第一次切换环境或修改分应用策略后，请先将目标 App 从后台划掉再重新打开。
-6. **路线 / 分应用策略**：在「路线管理」创建多点轨迹；在「应用」中为目标 App 设置独立伪造策略。
+2. **选择语言**：默认跟随系统语言；如需修改，在「系统 → 语言」中选择并立即生效。
+3. **选择位置**：在「地图选点」选择位置，或在「位置库」直接选择已保存位置 / 预置城市。
+4. **确认模拟项**：回到主页，按需打开「定位（GPS / Fused）」「WiFi 扫描与连接」「基站 / 运营商」「蓝牙」。
+5. **开始模拟**：点击「开始模拟」，确认顶部状态胶囊变为「模拟中」。
+6. **重新打开目标 App**：第一次切换环境或修改分应用策略后，请先将目标 App 从后台划掉再重新打开。
+7. **路线 / 分应用策略**：在「路线管理」创建多点轨迹；在「应用」中为目标 App 设置独立伪造策略。
 
 ---
 
@@ -139,6 +147,9 @@
 
 ### 支持哪些 Android 版本？
 支持 Android 10 及以上（API 29+），完整功能需要 Root 与兼容 libxposed API 102 的 LSPosed 环境。
+
+### 支持哪些语言？如何切换？
+App 默认跟随系统语言，也支持在「系统 → 语言」手动切换简体中文、English、日本語、한국어、Español、Русский；切换不影响登录、授权、位置数据与模拟配置。
 
 ### 为什么切换环境后目标 App 没有变化？
 请确认：LSPosed 作用域已勾选目标 App；目标 App 已在 ENVX-102 中设置为「伪造」；修改后已将目标 App 强停并重新打开；目标 App 未缓存旧位置。部分 App 还需打开「基站直通」或检查隐藏 Mock 痕迹设置。
@@ -156,18 +167,19 @@
 
 ## 关键词 / Keywords
 
-**中文关键词**：ENVX-102、ENVX、安卓虚拟定位、Android 定位模拟、GPS 定位模拟、位置伪装、虚拟位置、模拟位置、Mock Location、LSPosed 定位模块、Xposed 定位模块、Root 虚拟定位、免 Root 模拟定位、WiFi 扫描模拟、WiFi 伪装、基站模拟、运营商模拟、SIM 运营商切换、蓝牙环境模拟、蓝牙名称修改、地图选点、位置库、环境库、路线模拟、轨迹模拟、分应用策略、隐藏 Mock 痕迹、照片 EXIF 修改、Android 16 定位模块
+**中文关键词**：ENVX-102、ENVX、安卓虚拟定位、Android 定位模拟、GPS 定位模拟、位置伪装、虚拟位置、模拟位置、Mock Location、LSPosed 定位模块、Xposed 定位模块、Root 虚拟定位、免 Root 模拟定位、WiFi 扫描模拟、WiFi 伪装、基站模拟、运营商模拟、SIM 运营商切换、蓝牙环境模拟、蓝牙名称修改、地图选点、位置库、环境库、路线模拟、轨迹模拟、分应用策略、隐藏 Mock 痕迹、照片 EXIF 修改、Android 16 定位模块、多语言界面、跟随系统语言、App 多语言、中文 英文 日文 韩文 西班牙文 俄文
 
-**English Keywords**：ENVX-102, Android location simulator, Android mock location, fake GPS, GPS spoofer, location spoofer, LSPosed module, Xposed module, libxposed API 102, rooted Android location spoofing, WiFi scan simulator, WiFi spoofer, cell tower simulator, telephony operator simulator, Bluetooth environment simulator, route simulation, per-app location mock, mock location hider, location history, environment library, Android LBS testing tool
+**English Keywords**：ENVX-102, Android location simulator, Android mock location, fake GPS, GPS spoofer, location spoofer, LSPosed module, Xposed module, libxposed API 102, rooted Android location spoofing, WiFi scan simulator, WiFi spoofer, cell tower simulator, telephony operator simulator, Bluetooth environment simulator, route simulation, per-app location mock, mock location hider, location history, environment library, Android LBS testing tool, multilingual app, follow system language, multi-language UI, Chinese English Japanese Korean Spanish Russian
 
 ---
 
 ## 版本信息
 
-- 当前版本：`v1.0.0`（Android 构建号 `407`）
-- APK SHA-256：`D7D3CF373E739DF1B45AD320D474873346DD3BD6639B33E1BEC57943C33B7B56`
+- 当前版本：`v1.1.0`（Android 构建号 `408`）
+- APK SHA-256：`9A933F439F85F4F1847E49023A68D1DABBB1F9E1AF6A438B0DDFEB46C38BCE7B`
 - 包名：`com.vmock.envx102`
 - 模块框架：libxposed API 102（LSPosed）
+- 2026-12-21：ENVX-102 v1.1.0 发布，新增 App 内多语言界面（默认跟随系统，支持简体中文、English、日本語、한국어、Español、Русский 手动切换），新增语言设置页，保持原有登录、授权、位置数据与模拟配置
 - 2026-12-21：ENVX-102 v1.0.0 首次发布，包含全新应用图标、免 Root 基础模式、完整 Root + LSPosed 环境模拟、地图选点、位置库、路线模拟、分应用策略、虚拟媒体 EXIF 与安全加固
 
 ---
