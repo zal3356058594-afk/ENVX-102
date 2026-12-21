@@ -20,10 +20,10 @@
 </p>
 
 <p align="center">
-  <a href="https://aka.doubaocdn.com/s/FPexiGRfwD"><b>⬇️ 下载 ENVX-102 v1.1.0 APK（约 3.5 MB）</b></a>
+  <a href="https://api.envx.top/download/envx102-v1.1.0.apk"><b>⬇️ 下载 ENVX-102 v1.1.0 APK（约 3.5 MB，直接下载 .apk）</b></a>
 </p>
 
-> **下载说明**：点击上方按钮可直接下载安装包；如果 GitHub 内打开无法下载，请在新浏览器标签中打开该链接。当前仓库用于软件介绍与安装包下载，源码暂未公开。
+> **下载说明**：点击上方按钮可直接下载 **.apk 安装包**（不是压缩包）；如果 GitHub 内打开无法下载，请在新浏览器标签中打开该链接。当前仓库用于软件介绍与安装包下载，源码暂未公开。
 >
 > **语言说明**：App 内置多语言界面，默认跟随系统语言，也可在「系统 → 语言」中手动切换 **简体中文 / English / 日本語 / 한국어 / Español / Русский**；系统语言不在列表内时回退简体中文。本 README 提供英文介绍页。
 
@@ -176,6 +176,7 @@ App 默认跟随系统语言，也支持在「系统 → 语言」手动切换�
 ## 版本信息
 
 - 当前版本：`v1.1.0`（Android 构建号 `408`）
+- 直链下载：`https://api.envx.top/download/envx102-v1.1.0.apk`
 - APK SHA-256：`9A933F439F85F4F1847E49023A68D1DABBB1F9E1AF6A438B0DDFEB46C38BCE7B`
 - 包名：`com.vmock.envx102`
 - 模块框架：libxposed API 102（LSPosed）
