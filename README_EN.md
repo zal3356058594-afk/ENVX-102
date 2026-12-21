@@ -20,10 +20,10 @@
 </p>
 
 <p align="center">
-  <a href="https://aka.doubaocdn.com/s/FPexiGRfwD"><b>⬇️ Download ENVX-102 v1.1.0 APK (about 3.5 MB)</b></a>
+  <a href="https://api.envx.top/download/envx102-v1.1.0.apk"><b>⬇️ Download ENVX-102 v1.1.0 APK (about 3.5 MB, direct .apk)</b></a>
 </p>
 
-> **Download note**: Click the button above to download the APK directly. If it cannot be opened inside GitHub, open the link in a new browser tab. This repository currently hosts the project introduction and APK download; the source code is not public yet.
+> **Download note**: Click the button above to download the **.apk installer directly** (not a ZIP archive). If it cannot be opened inside GitHub, open the link in a new browser tab. This repository currently hosts the project introduction and APK download; the source code is not public yet.
 >
 > **Language note**: The app now includes a built-in multilingual UI that follows the system language by default. You can also switch manually in **System → Language** between **Simplified Chinese / English / 日本語 / 한국어 / Español / Русский**. Unsupported system languages fall back to Simplified Chinese.
 
@@ -149,6 +149,7 @@ Android location simulator, Android mock location, fake GPS, GPS spoofer, locati
 ## Version
 
 - Current version: `v1.1.0` (Android build number `408`)
+- Direct download: `https://api.envx.top/download/envx102-v1.1.0.apk`
 - Package: `com.vmock.envx102`
 - Module framework: libxposed API 102 (LSPosed)
 - APK SHA-256: `9A933F439F85F4F1847E49023A68D1DABBB1F9E1AF6A438B0DDFEB46C38BCE7B`
