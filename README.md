@@ -13,6 +13,7 @@
   <img alt="Framework" src="https://img.shields.io/badge/Root-LSPosed%20API%20102-5B5BF5">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/Version-1.1.0-1F6FEB">
+  <img alt="UI Languages" src="https://img.shields.io/badge/UI-6%20Languages-8B5CF6">
 </p>
 
 <p align="center">
@@ -26,6 +27,29 @@
 > **下载说明**：点击上方按钮可直接下载 **.apk 安装包**（不是压缩包）；如果 GitHub 内打开无法下载，请在新浏览器标签中打开该链接。当前仓库用于软件介绍与安装包下载，源码暂未公开。
 >
 > **语言说明**：App 内置多语言界面，默认跟随系统语言，也可在「系统 → 语言」中手动切换 **简体中文 / English / 日本語 / 한국어 / Español / Русский**；系统语言不在列表内时回退简体中文。本 README 提供英文介绍页。
+
+---
+
+## 界面预览
+
+<table>
+  <tr>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/owHHmADGy7" width="220" alt="地图选点"><br><b>地图选点</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/XgOHjC9vUv" width="220" alt="功能页"><br><b>功能入口</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/hkjOoMrECp" width="220" alt="环境库"><br><b>环境库 / 位置库</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/CX4LCgV2Bq" width="220" alt="多语言设置"><br><b>多语言设置</b></td>
+  </tr>
+</table>
+
+---
+
+## 为什么选择 ENVX-102
+
+- **双模式**：免 Root 基础模式开箱可用；Root + LSPosed 完整模式覆盖系统级定位、WiFi、基站与蓝牙环境
+- **全链路环境模拟**：GPS / Fused Location、WiFi 扫描、基站与运营商、蓝牙名称/配对设备、路线轨迹联动切换
+- **测试友好**：分应用伪造/放行、基站直通、隐藏 Mock 痕迹、环境 JSON 导入导出、位置历史回滚、系统服务一键自检
+- **现代兼容**：支持 Android 10–16，适配 libxposed API 102，内置 6 种界面语言
+- **安全加固**：APK 签名完整性校验、AndroidKeyStore AES-256-GCM 令牌加密、R8 混淆与 APK v3 签名
 
 ---
 
