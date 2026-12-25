@@ -13,6 +13,7 @@
   <img alt="Framework" src="https://img.shields.io/badge/Root-LSPosed%20API%20102-5B5BF5">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Version" src="https://img.shields.io/badge/Version-1.1.0-1F6FEB">
+  <img alt="UI Languages" src="https://img.shields.io/badge/UI-6%20Languages-8B5CF6">
 </p>
 
 <p align="center">
@@ -26,6 +27,29 @@
 > **Download note**: Click the button above to download the **.apk installer directly** (not a ZIP archive). If it cannot be opened inside GitHub, open the link in a new browser tab. This repository currently hosts the project introduction and APK download; the source code is not public yet.
 >
 > **Language note**: The app now includes a built-in multilingual UI that follows the system language by default. You can also switch manually in **System → Language** between **Simplified Chinese / English / 日本語 / 한국어 / Español / Русский**. Unsupported system languages fall back to Simplified Chinese.
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/owHHmADGy7" width="220" alt="Map picker"><br><b>Map picker</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/XgOHjC9vUv" width="220" alt="Tools"><br><b>Tools</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/hkjOoMrECp" width="220" alt="Environment library"><br><b>Environment library</b></td>
+    <td align="center"><img src="https://aka.doubaocdn.com/s/CX4LCgV2Bq" width="220" alt="Language settings"><br><b>Language settings</b></td>
+  </tr>
+</table>
+
+---
+
+## Why ENVX-102
+
+- **Dual mode**: no-root basic mode works out of the box; Root + LSPosed full mode covers system-level location, WiFi, cell and Bluetooth environments
+- **Full-stack environment simulation**: GPS / Fused Location, WiFi scans, cell towers & carriers, Bluetooth name/paired devices, and route tracks
+- **QA friendly**: per-app spoof/passthrough policies, cell passthrough, mock-trace hiding, JSON environment import/export, location history rollback, and a built-in system self-check
+- **Modern compatibility**: Android 10–16, libxposed API 102, and 6 UI languages
+- **Security hardening**: APK signature integrity verification, AndroidKeyStore AES-256-GCM token encryption, R8 obfuscation and APK v3 signing
 
 ---
 
